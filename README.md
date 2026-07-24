@@ -84,13 +84,20 @@ silvora.space/
 
 ## 4. Ảnh minh họa
 
-> Bổ sung ảnh chụp màn hình thực tế của website vào các vị trí dưới đây khi hoàn thiện báo cáo.
+![Ảnh trang chủ ]
+<img width="1912" height="1050" alt="image" src="https://github.com/user-attachments/assets/7192d0fc-2c70-499a-ace6-3b9a5f60a094" />
+![Ảnh Danh Mục Sản Phẩm]
+<img width="1878" height="1053" alt="image" src="https://github.com/user-attachments/assets/0168bfdb-f508-48c7-b389-ff85217fb596" />
 
-![Ảnh trang chủ ](image-1.png)
-![Ảnh Danh Mục Sản Phẩm](image-2.png)
-![Ảnh Chi Tiết Sản Phẩm](image-3.png)
-![Ảnh Policy](image-4.png)
-![Ảnh A+ Content](image-5.png)
+![Ảnh Chi Tiết Sản Phẩm]
+<img width="1883" height="1048" alt="image" src="https://github.com/user-attachments/assets/7c517930-3fab-41f0-ad9b-0c728328b273" />
+
+![Ảnh Policy]
+<img width="1860" height="1042" alt="image" src="https://github.com/user-attachments/assets/a6278270-9f34-475a-bd27-6ba2424f9038" />
+
+![Ảnh A+ Content]
+<img width="1470" height="796" alt="image" src="https://github.com/user-attachments/assets/245ceb00-1ffe-4142-94c9-1263983321a0" />
+
 ---
 
 ## 5. Kết quả đạt được
