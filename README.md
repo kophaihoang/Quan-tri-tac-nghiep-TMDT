@@ -1,5 +1,3 @@
-# Quan-tri-tac-nghiep-TMDT
-Bai tap quan tri tac nghiep tmdt
 # SILVORA — Website Thương mại điện tử Trang sức Bạc (Bài tập môn Thiết kế/Triển khai Website TMĐT)
 
 > Xây dựng website bán hàng trang sức bạc hoàn chỉnh trên nền tảng **Odoo** (e-commerce mã nguồn mở), từ trang chủ, danh mục sản phẩm, giỏ hàng đến các trang chính sách khách hàng.
